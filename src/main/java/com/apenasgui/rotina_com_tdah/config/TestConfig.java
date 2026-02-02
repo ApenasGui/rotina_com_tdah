@@ -29,9 +29,11 @@ public class TestConfig implements CommandLineRunner {
         Mission mission1 = new Mission(null, "Estudar", "Sentar e estudar nem que seja por 10 minutos", user1);
         Mission mission2 = new Mission(null, "Ler", "ler 15 minutinhos", user2);
         Mission missions3 = new Mission(null, "Relaxar", "Pausa merecida", user2);
+        Mission mission4 = new Mission(null, "Testar", "Testando addMission", null);
 
+        user1.addMission(mission4);
         userRepository.saveAll(Arrays.asList(user1, user2));
-        missionRepository.saveAll(Arrays.asList(mission1, mission2, missions3));
+        missionRepository.saveAll(Arrays.asList(mission1, mission2, missions3, mission4));
     }
 
 

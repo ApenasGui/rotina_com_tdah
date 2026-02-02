@@ -109,4 +109,9 @@ public class User implements Serializable {
     public int hashCode() {
         return Objects.hashCode(id);
     }
+
+    public void addMission(Mission mission){
+        missions.add(mission);
+        mission.setUser(this);
+    }
 }

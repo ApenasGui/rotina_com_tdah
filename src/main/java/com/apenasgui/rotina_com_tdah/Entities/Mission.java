@@ -1,6 +1,6 @@
 package com.apenasgui.rotina_com_tdah.Entities;
 
-import com.apenasgui.rotina_com_tdah.enums.MissionStatus;
+import com.apenasgui.rotina_com_tdah.Entities.enums.MissionStatus;
 import jakarta.persistence.*;
 
 import java.time.LocalDate;
