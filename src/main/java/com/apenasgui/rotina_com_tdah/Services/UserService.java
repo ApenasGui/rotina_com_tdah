@@ -22,4 +22,16 @@ public class UserService {
         Optional<User> objetoUser = userRepository.findById(id);
         return objetoUser.get();
     }
+
+    public User insert(User user){
+        if(user.getPassword() == null || user.getPassword().length() < 6){
+            throw new RuntimeException("Senha deve ser maior do que 6 caracteres");
+        }
+
+        if(!user.getPassword().matches(".*[0-9].*")){
+            throw new RuntimeException("Senha deve conter pelo menos um número");
+        }
+
+        return userRepository.save(user);
+    }
 }

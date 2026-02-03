@@ -23,7 +23,7 @@ public class TestConfig implements CommandLineRunner {
 
     @Override
     public void run(String... args) throws Exception {
-        User user1 = new User(null, "guinose", "guinose@teste.com", "teste_password");
+        User user1 = new User(null, "guinose", "guinose@teste.com", "testePassword1");
         User user2 = new User(null, "melzinha", "mel@email.teste", "teste001");
 
         Mission mission1 = new Mission(null, "Estudar", "Sentar e estudar nem que seja por 10 minutos", user1);
